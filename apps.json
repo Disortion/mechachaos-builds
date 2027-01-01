@@ -1,30 +1,30 @@
 {
- "mark": "2ddd03dae2b984b2",
+ "mark": "6ffc18c6337f45c9",
  "date": "2027-01-01",
  "apps": {
   "windows": {
-   "file": "Mechachaos-Windows-2ddd03dae2b984b2.zip",
-   "size": 284182955,
-   "mark": "2ddd03dae2b984b2",
-   "sha256": "5c993c278f1029bcc56c622cb4a22b50a33f1ba4277e4a0167bbc3b266640f2c"
+   "file": "Mechachaos-Windows-6ffc18c6337f45c9.zip",
+   "size": 284185681,
+   "mark": "6ffc18c6337f45c9",
+   "sha256": "387f9c13fd40fd9cd22f3f84352a71354df17d3a03a3f370e37a9c774702bbc4"
   },
   "mac": {
-   "file": "Mechachaos-Mac-2ddd03dae2b984b2.zip",
-   "size": 302637719,
-   "mark": "2ddd03dae2b984b2",
-   "sha256": "21b53b7f4a10b3cf9399bfaf65f3d7c3a3d289c661a41ea50f79df0fbaf124ef"
+   "file": "Mechachaos-Mac-6ffc18c6337f45c9.zip",
+   "size": 302640217,
+   "mark": "6ffc18c6337f45c9",
+   "sha256": "b1f32172e658838156308c259fd383eaaf768c4c2b921657f8e4340544ae07db"
   },
   "linux": {
-   "file": "Mechachaos-Linux-2ddd03dae2b984b2.zip",
-   "size": 276831758,
-   "mark": "2ddd03dae2b984b2",
-   "sha256": "17d2f41336b56c51929e40150a4659ae9300a1935408c2da40d0adf97a4f8066"
+   "file": "Mechachaos-Linux-6ffc18c6337f45c9.zip",
+   "size": 276834072,
+   "mark": "6ffc18c6337f45c9",
+   "sha256": "10cc152dd8bafd26318ee30abfe7d1596a2a23d3a8c3809f6c05a8de80074e13"
   },
   "android": {
-   "file": "Mechachaos-Android-2ddd03dae2b984b2.apk",
-   "size": 186720913,
-   "mark": "2ddd03dae2b984b2",
-   "sha256": "70945ed1b55997266aa144e80a78fa55a804a0ee9d7e5c9f7a53bbc4f6578c1d"
+   "file": "Mechachaos-Android-6ffc18c6337f45c9.apk",
+   "size": 186723445,
+   "mark": "6ffc18c6337f45c9",
+   "sha256": "fb1deca637ade9fc5921ae6732876c102d111d454fbabc7cdadc0ffd2b7372f5"
   }
  }
 }
