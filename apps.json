@@ -1,30 +1,46 @@
 {
- "mark": "2180d52f84bcb5f4",
+ "mark": "e9b6246a035d5adc",
  "date": "2027-01-02",
+ "setup": "bcd212b8fd8990d2",
  "apps": {
   "windows": {
-   "file": "Mechachaos-Windows-2180d52f84bcb5f4.zip",
-   "size": 287137844,
-   "mark": "2180d52f84bcb5f4",
-   "sha256": "23a471730c1f08571cba7f971ccffb61c8e91ca2dc92f2b7cb475bf0dd0dadd4"
+   "file": "Mechachaos-Windows-e9b6246a035d5adc.zip",
+   "size": 287354416,
+   "mark": "e9b6246a035d5adc",
+   "sha256": "68d492d6098747c2796e50bbf8265fdfa8da52b75bd45462ac5090f515b15ccb",
+   "setup": {
+    "file": "Mechachaos-Setup-e9b6246a035d5adc.exe",
+    "size": 286230480,
+    "sha256": "2abb7405de864311a0bf2665da51d841674f03959f9455e6c8190ac0f6af8525"
+   }
   },
   "mac": {
-   "file": "Mechachaos-Mac-2180d52f84bcb5f4.zip",
-   "size": 305582426,
-   "mark": "2180d52f84bcb5f4",
-   "sha256": "7f7341074ed6510b7e9d736e2614f8c6faba790324f500b21a880d1ad3215000"
+   "file": "Mechachaos-Mac-e9b6246a035d5adc.zip",
+   "size": 305800376,
+   "mark": "e9b6246a035d5adc",
+   "sha256": "b642f50db23eefb66ad7d0c531920cb2e760dbafe662b39e65d0b239d1d5ede9",
+   "setup": {
+    "file": "Mechachaos-Mac-e9b6246a035d5adc.dmg",
+    "size": 307631443,
+    "sha256": "e4c6dc093b34ba1f85cca19620c48946e88751d2818f9a448ccaf75af896d6ad"
+   }
   },
   "linux": {
-   "file": "Mechachaos-Linux-2180d52f84bcb5f4.zip",
-   "size": 279781221,
-   "mark": "2180d52f84bcb5f4",
-   "sha256": "f649704923595f964d13977fdffc6c92ccd78bef792cee4a3d8497d648993df4"
+   "file": "Mechachaos-Linux-e9b6246a035d5adc.zip",
+   "size": 279998933,
+   "mark": "e9b6246a035d5adc",
+   "sha256": "a4a97d79f854cbf6cea6a4d2f9b46ca8848a17b00fdc99a91ca85fc787730943",
+   "setup": {
+    "file": "Mechachaos-Linux-e9b6246a035d5adc.run",
+    "size": 278923273,
+    "sha256": "41d17f5d2a5acd0890bbf5100661d0bf691270f2e66d9f404ddc99a7d287ed14"
+   }
   },
   "android": {
-   "file": "Mechachaos-Android-2180d52f84bcb5f4.apk",
-   "size": 189820732,
-   "mark": "2180d52f84bcb5f4",
-   "sha256": "f01d1fcac398d9d74c5dc112a447d6bffa27d36328e64e03b9ed8c70a9f9d38c"
+   "file": "Mechachaos-Android-e9b6246a035d5adc.apk",
+   "size": 190044290,
+   "mark": "e9b6246a035d5adc",
+   "sha256": "8b50ecc24592b8dad0fccb5ac6d69711695f1ca0478295c2a24a9b1a5c6f760a"
   }
  }
 }
